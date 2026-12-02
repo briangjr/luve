@@ -1,4 +1,1 @@
-LUX v0.7.8 — Blackjack and Private Results
-Install after v0.7.7. Replace index.html, blackjack-v046.js, games-v055.js. Add lux-results-v078.js and lux-blackjack-v078.css. Keep all other files and assets. No save reset.
-21+3 side bets use the initial two cards and dealer upcard; highest qualifying payout only. Side wagers are selected per hand and are not repeated by Repeat main bets. A round left after dealing forfeits its stake; leaving before dealing refunds bets. History stores new Blackjack and Roulette rounds in the existing save; no prior historical records are available. Last month means rolling 30 days. Virtual losses do not equal actual savings.
-Visual update uses existing felt asset, CSS styling, and short dealing animation; no affiliation with DraftKings. Syntax checked; live iPhone and full app regression testing not performed.
+Replace index.html only in your existing v0.7.8 site. Prevents ordinary pinch and double-tap page zoom, reduces overscroll, and prevents iOS focus zoom on form controls. Single-finger controls and scrolling remain enabled. OS accessibility zoom is not disabled. No save changes. Not tested on a physical iPhone.
